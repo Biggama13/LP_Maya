@@ -3,7 +3,7 @@
 
   // ---- Configuração ----
   // ID do Google Analytics (ex.: 'G-XXXXXXXXXX'). Vazio = nada é carregado nem exibido.
-  var GA_ID = '';
+  var GA_ID = 'G-9VFE70PWKH';
   var WHATSAPP = '5513996936298';
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
